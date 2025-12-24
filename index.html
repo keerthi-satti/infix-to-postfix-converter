@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Infix to Postfix Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Infix to Postfix Conversion</h1>
+
+<div class="input-section">
+    <input type="text" id="infixInput" placeholder="Example: ( -5 + 3 ) * 2">
+    <button onclick="start()">Start</button>
+</div>
+
+<div class="container">
+    <div class="left">
+        <h3>Expression Scan</h3>
+        <p><strong>Current Token</strong></p>
+        <div class="box" id="currentToken">-</div>
+
+        <p><strong>Action</strong></p>
+        <div class="box" id="actionBox">-</div>
+    </div>
+
+    <div class="right">
+        <h3>Operator Stack</h3>
+        <ul id="stackView"></ul>
+
+        <h3>Postfix Output</h3>
+        <div class="box" id="outputBox">-</div>
+    </div>
+</div>
+
+<div class="explanation">
+    <h3>Explanation</h3>
+    <p id="explanationText">-</p>
+</div>
+
+<div class="buttons">
+    <button onclick="nextStep()">Next Step</button>
+    <button onclick="reset()">Reset</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
